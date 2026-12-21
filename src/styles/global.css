@@ -60,7 +60,7 @@ h4 {
 }
 
 h1 {
-  font-size: clamp(2.3rem, 4.5vw, 4.05rem);
+  font-size: clamp(2.1rem, 4.3vw, 3.8rem);
   font-weight: 650;
   margin-bottom: 24px;
 }
@@ -180,6 +180,13 @@ section[id] {
   color: var(--muted);
 }
 
+.home-intro > *,
+.feature-card > *,
+.split-section > *,
+.info-card {
+  min-width: 0;
+}
+
 .lead {
   font-size: 1.15rem;
   line-height: 1.75;
@@ -197,7 +204,7 @@ section[id] {
 
 .page-intro .lead,
 .intro-copy {
-  max-width: 770px;
+  max-width: 68ch;
 }
 
 .intro-copy {
@@ -405,6 +412,7 @@ section[id] {
 }
 
 .prose {
+  max-width: 68ch;
   color: var(--muted);
 }
 
@@ -502,7 +510,12 @@ section[id] {
 
 .article-section > p:not(.eyebrow),
 .article-section > ul {
+  max-width: 70ch;
   color: var(--muted);
+}
+
+.article-section > :last-child {
+  margin-bottom: 0;
 }
 
 .article-section > h3 {
@@ -714,7 +727,7 @@ section[id] {
   }
 
   h1 {
-    font-size: 2.35rem;
+    font-size: clamp(1.95rem, 7.8vw, 2.2rem);
   }
 
   .actions {
