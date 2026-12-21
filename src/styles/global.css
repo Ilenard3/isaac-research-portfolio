@@ -111,7 +111,7 @@ section[id] {
   transform: translateY(0);
 }
 
-/* SHARED HEADER */
+/* HEADER */
 
 .site-header {
   display: flex;
@@ -128,10 +128,6 @@ section[id] {
   font-size: 1.2rem;
   text-decoration: none;
   letter-spacing: -0.04em;
-}
-
-.wordmark span {
-  color: var(--accent);
 }
 
 .site-header nav {
@@ -154,7 +150,7 @@ section[id] {
   border-bottom-color: var(--accent);
 }
 
-/* LABELS AND INTRODUCTIONS */
+/* LABELS */
 
 .eyebrow,
 .card-label {
@@ -166,6 +162,8 @@ section[id] {
   color: var(--accent);
   margin-bottom: 14px;
 }
+
+/* INTRODUCTIONS */
 
 .home-intro {
   display: grid;
@@ -213,7 +211,7 @@ section[id] {
   margin-bottom: 25px;
 }
 
-/* BUTTONS AND LINKS */
+/* BUTTONS */
 
 .actions {
   display: flex;
@@ -246,7 +244,7 @@ section[id] {
   font-weight: 650;
 }
 
-/* RESEARCH SUMMARY PANEL */
+/* SUMMARY PANEL */
 
 .brief-panel {
   padding: 27px;
@@ -280,7 +278,7 @@ section[id] {
   line-height: 1.65;
 }
 
-/* PAGE SECTIONS */
+/* SECTIONS */
 
 .section {
   border-top: 1px solid var(--border);
@@ -392,7 +390,7 @@ section[id] {
   margin-bottom: 0;
 }
 
-/* TWO-COLUMN WRITING SECTIONS */
+/* WRITING SECTIONS */
 
 .split-section {
   display: grid;
@@ -560,7 +558,7 @@ section[id] {
   color: var(--text);
 }
 
-/* SHARED FOOTER */
+/* FOOTER */
 
 .site-footer {
   display: flex;

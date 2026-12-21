@@ -13,7 +13,9 @@ const {
   section = "home"
 } = Astro.props;
 
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 
 const navigation = [
   {
@@ -38,10 +40,12 @@ const navigation = [
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1"
     />
+
     <meta name="description" content={description} />
     <meta name="theme-color" content="#193c34" />
 
@@ -49,10 +53,12 @@ const navigation = [
       property="og:title"
       content={`${title} | Isaac Lenard`}
     />
+
     <meta
       property="og:description"
       content={description}
     />
+
     <meta property="og:type" content="website" />
 
     <title>{title} | Isaac Lenard</title>
@@ -66,7 +72,7 @@ const navigation = [
     <div class="site-shell">
       <header class="site-header">
         <a class="wordmark" href={base}>
-          Isaac Lenard<span>.</span>
+          Isaac Lenard
         </a>
 
         <nav aria-label="Main navigation">
@@ -101,8 +107,14 @@ const navigation = [
         </div>
 
         <div class="footer-links">
-          <a href={`${base}research/`}>Research</a>
-          <a href={`${base}about/`}>About</a>
+          <a href={`${base}research/`}>
+            Research
+          </a>
+
+          <a href={`${base}about/`}>
+            About
+          </a>
+
           <a href="https://github.com/Ilenard3">
             GitHub ↗
           </a>
