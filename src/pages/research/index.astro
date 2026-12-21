@@ -1,0 +1,195 @@
+---
+import SiteLayout from "../../layouts/SiteLayout.astro";
+
+const base = import.meta.env.BASE_URL;
+---
+
+<SiteLayout
+  title="Research"
+  section="research"
+  description="Isaac Lenard’s research interests and current work in modular dental biomechanics model development."
+>
+  <section class="page-intro">
+    <p class="eyebrow">
+      Research / Interests & current work
+    </p>
+
+    <h1>
+      Connecting biological structure with experimental design.
+    </h1>
+
+    <p class="lead">
+      My current work explores physical models as tools for
+      investigating dental mechanics. I’m interested in how
+      anatomy, material behavior, and experimental constraints
+      come together in a model that can be built and evaluated.
+    </p>
+  </section>
+
+  <section
+    class="section"
+    aria-labelledby="project-list-title"
+  >
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Current project</p>
+
+        <h2 id="project-list-title">
+          Modular Dental Biomechanics Model
+        </h2>
+      </div>
+
+      <span class="status">In development</span>
+    </div>
+
+    <article class="feature-card">
+      <div>
+        <p class="card-label">
+          GJ-01 / University of South Carolina
+        </p>
+
+        <h3>
+          Development and feasibility testing of a modular
+          synthetic gingival-jaw model.
+        </h3>
+
+        <p>
+          The original proposal asks whether a tooth-bearing
+          partial-jaw model can support repeatable deformation
+          measurements under repeated controlled loading, with
+          an initial comparison involving synthetic gingival
+          thickness.
+        </p>
+
+        <p>
+          Current preparation focuses on the model’s anatomical
+          basis, source geometry, potential materials, and the
+          CAD skills needed to develop components. The final
+          experiment will depend on literature review, mentor
+          guidance, and pilot evidence.
+        </p>
+
+        <a
+          class="button"
+          href={`${base}research/gingival-jaw/`}
+        >
+          Explore the full project →
+        </a>
+      </div>
+
+      <aside class="feature-aside">
+        <h4>Mentorship</h4>
+
+        <dl class="fact-list">
+          <div>
+            <dt>Faculty mentor</dt>
+            <dd>Dr. Ahmed A. Alshareef</dd>
+          </div>
+
+          <div>
+            <dt>Graduate research mentor</dt>
+            <dd>Peace Aina</dd>
+          </div>
+
+          <div>
+            <dt>My role</dt>
+            <dd>
+              Undergraduate project development and
+              technical preparation
+            </dd>
+          </div>
+        </dl>
+      </aside>
+    </article>
+  </section>
+
+  <section
+    class="section"
+    aria-labelledby="interests-title"
+  >
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Areas I’m exploring</p>
+
+        <h2 id="interests-title">
+          Questions guiding my learning
+        </h2>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <article class="info-card">
+        <p class="card-label">Anatomy & function</p>
+
+        <h3>What should be represented?</h3>
+
+        <p>
+          I want to understand tooth-supporting tissues and their
+          mechanical roles well enough to explain which structures
+          belong in a physical model and which simplifications
+          are justified.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <p class="card-label">Materials & fabrication</p>
+
+        <h3>What can be reproduced?</h3>
+
+        <p>
+          I’m interested in the relationship between a synthetic
+          material’s behavior, the way a component is manufactured,
+          and the consistency of the resulting assembly.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <p class="card-label">Experimental mechanics</p>
+
+        <h3>What can be measured?</h3>
+
+        <p>
+          I’m learning how loading, supports, sensors, and imaging
+          influence what an experiment can reveal, and how to
+          distinguish model behavior from variation introduced
+          by the setup.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section split-section">
+    <div>
+      <p class="eyebrow">Research approach</p>
+
+      <h2>
+        Developing a platform before extending the questions.
+      </h2>
+    </div>
+
+    <div class="prose">
+      <p>
+        A modular assembly appeals to me because it allows
+        parts to be replaced and revised. Each version can
+        address a particular issue, such as fit, alignment,
+        material choice, or access for observation.
+      </p>
+
+      <p>
+        The project’s first contribution needs to be established
+        through its performance: can the components be made and
+        positioned consistently, and can the chosen measurements
+        support interpretation? A more detailed model is useful
+        when its added complexity serves that purpose.
+      </p>
+
+      <p>
+        My longer-term interests include biomedical technology
+        and practical applications of model development. The
+        present work is an opportunity to build the scientific
+        understanding and technical judgment needed to explore
+        those directions.
+      </p>
+    </div>
+  </section>
+</SiteLayout>

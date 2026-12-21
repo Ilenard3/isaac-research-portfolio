@@ -1,313 +1,425 @@
 ---
-import "../../styles/global.css";
+import SiteLayout from "../../layouts/SiteLayout.astro";
 
 const base = import.meta.env.BASE_URL;
 ---
 
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta
-      name="description"
-      content="Development of a modular synthetic dental model for controlled mechanical experimentation."
-    />
-    <meta name="theme-color" content="#193c34" />
-    <title>Modular Dental Model | Isaac Lenard</title>
-  </head>
+<SiteLayout
+  title="Modular Dental Model"
+  section="research"
+  description="Project rationale, proposed approach, and current preparation for Isaac Lenard’s modular synthetic dental biomechanics model."
+>
+  <section class="page-intro">
+    <a
+      class="back-link"
+      href={`${base}research/`}
+    >
+      ← Research overview
+    </a>
 
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <p class="eyebrow">
+      GJ-01 / Experimental dental biomechanics
+    </p>
 
-    <div class="page">
-      <header class="site-header">
-        <a class="name" href={base}>
-          Isaac Lenard<span>.</span>
-        </a>
+    <h1>Modular Dental Biomechanics Model</h1>
 
-        <nav aria-label="Main navigation">
-          <a href={`${base}#research`}>Research</a>
-          <a href={`${base}#development`}>Development</a>
-          <a href={`${base}#about`}>About</a>
-        </nav>
-      </header>
+    <p class="lead">
+      Developing a synthetic tooth-bearing partial-jaw model
+      with replaceable components for controlled mechanical
+      experimentation.
+    </p>
 
-      <main id="main">
-        <section class="hero" aria-labelledby="project-heading">
-          <p class="eyebrow">GJ-01 / Experimental dental biomechanics</p>
+    <div class="tags">
+      <span>Model development</span>
+      <span>CAD & fabrication</span>
+      <span>Repeated loading</span>
+      <span>Feasibility</span>
+    </div>
+  </section>
 
-          <h1 id="project-heading">Modular Dental Model</h1>
+  <div class="project-layout">
+    <aside
+      class="project-sidebar"
+      aria-label="On this page"
+    >
+      <p class="eyebrow">Project guide</p>
 
-          <p class="intro">
-            Developing a physical platform for investigating mechanical
-            response through replaceable components, controlled loading,
-            and repeatable measurements.
+      <nav>
+        <a href="#purpose">Purpose</a>
+        <a href="#question">Research question</a>
+        <a href="#model">Model concept</a>
+        <a href="#approach">Proposed approach</a>
+        <a href="#contribution">My work so far</a>
+        <a href="#mentorship">Mentorship</a>
+        <a href="#resources">Selected resource</a>
+      </nav>
+
+      <div class="sidebar-note">
+        <span class="status">
+          Early-stage development
+        </span>
+
+        <p>
+          Current focus: literature review, anatomical
+          understanding, and CAD preparation.
+        </p>
+      </div>
+    </aside>
+
+    <div class="project-body">
+      <section
+        class="article-section"
+        id="purpose"
+      >
+        <p class="eyebrow">01 / Purpose</p>
+
+        <h2>
+          A physical model that can be revised and evaluated.
+        </h2>
+
+        <p>
+          The project’s purpose is to develop and assess a modular
+          synthetic partial-jaw model as an experimental platform.
+          Its immediate value depends on whether it can be
+          fabricated, assembled, loaded, and measured consistently
+          enough to support a controlled comparison.
+        </p>
+
+        <p>
+          The original mentor-reviewed proposal is titled
+          <em>
+            Development and Feasibility Testing of a Modular
+            Synthetic Gingival-Jaw Model Under Repeated Loading
+          </em>.
+          It provides the working foundation for the project,
+          while important anatomical and experimental decisions
+          remain open.
+        </p>
+
+        <p>
+          My strongest interest is the process of building and
+          improving the platform. Understanding the biological
+          structures comes first, because the model’s components
+          need a clear role in the experiment.
+        </p>
+      </section>
+
+      <section
+        class="article-section"
+        id="question"
+      >
+        <p class="eyebrow">02 / Research question</p>
+
+        <h2>
+          Can a modular model support repeatable mechanical
+          comparisons?
+        </h2>
+
+        <div class="callout">
+          <h3>The original proposed comparison</h3>
+
+          <p>
+            Can a modular synthetic partial-jaw model and surface
+            deformation measurements distinguish reference and
+            reduced synthetic gingival-thickness conditions
+            during repeated controlled loading?
           </p>
+        </div>
 
-          <div class="hero-links">
-            <span class="status">Early-stage development</span>
-            <a class="text-link" href="#progress">View progress ↓</a>
-          </div>
-        </section>
+        <p>
+          That comparison remains a proposed direction. Its
+          anatomical rationale, thickness definitions, materials,
+          and measurement sensitivity need further investigation
+          before the main experiment is finalized.
+        </p>
 
-        <section class="section" aria-labelledby="overview-heading">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">The project</p>
-              <h2 id="overview-heading">
-                Building a useful experimental model
-              </h2>
-            </div>
-          </div>
+        <p>
+          The broader feasibility question is whether differences
+          between model conditions can be interpreted alongside
+          variation from fabrication, assembly, delivered loading,
+          and measurement.
+        </p>
+      </section>
 
-          <article class="project-card">
-            <p class="project-summary">
-              This project explores whether a modular synthetic
-              tooth-bearing partial-jaw model can be fabricated,
-              assembled, repeatedly loaded, and measured consistently
-              enough to support controlled mechanical comparisons.
-            </p>
+      <section
+        class="article-section"
+        id="model"
+      >
+        <p class="eyebrow">03 / Model concept</p>
 
-            <p>
-              The original mentor-reviewed proposal focused on comparing
-              reference and reduced synthetic gingival thickness.
-              Current preparation is examining the anatomical and
-              mechanical basis of that comparison before finalizing
-              the model and testing procedure.
-            </p>
+        <h2>What does “modular” mean here?</h2>
 
-            <dl class="project-details">
-              <div>
-                <dt>Researcher</dt>
-                <dd>Isaac Lenard</dd>
-              </div>
+        <p>
+          Rather than treating the jaw model as one permanently
+          joined object, the proposed assembly separates
+          components so selected parts can be replaced,
+          adjusted, or redesigned.
+        </p>
 
-              <div>
-                <dt>Faculty mentor</dt>
-                <dd>Dr. Ahmed A. Alshareef</dd>
-              </div>
-
-              <div>
-                <dt>Graduate research mentor</dt>
-                <dd>Peace Aina</dd>
-              </div>
-            </dl>
-
-            <p>
-              Working proposal title: Development and Feasibility
-              Testing of a Modular Synthetic Gingival-Jaw Model
-              Under Repeated Loading.
-            </p>
-          </article>
-        </section>
-
-        <section class="section" aria-labelledby="question-heading">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Research question</p>
-              <h2 id="question-heading">
-                Can the platform produce repeatable measurements?
-              </h2>
-            </div>
-          </div>
-
-          <p class="section-intro">
-            The initial feasibility question is whether variation from
-            fabrication, assembly, loading, and measurement can be
-            understood well enough to support a meaningful comparison
-            between model conditions.
-          </p>
-
-          <div class="development-grid">
-            <article class="development-card">
-              <span class="step-number">01 / Anatomy</span>
-              <h3>Define the representation</h3>
-              <p>
-                Identify which tooth-supporting structures need separate
-                representation and which simplifications suit the
-                experimental question.
-              </p>
-            </article>
-
-            <article class="development-card">
-              <span class="step-number">02 / Construction</span>
-              <h3>Develop modular components</h3>
-              <p>
-                Investigate geometry, materials, attachment, and
-                repositioning so components can be replaced and revised.
-              </p>
-            </article>
-
-            <article class="development-card">
-              <span class="step-number">03 / Measurement</span>
-              <h3>Evaluate consistency</h3>
-              <p>
-                Establish a suitable loading and measurement arrangement
-                before interpreting differences between conditions.
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section" aria-labelledby="approach-heading">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Proposed approach</p>
-              <h2 id="approach-heading">
-                Geometry, loading, and observation
-              </h2>
-            </div>
-          </div>
-
-          <article class="project-card">
-            <h3>Model development</h3>
-            <p>
-              Investigate existing anatomical geometry as a starting
-              point, then use CAD to explore replaceable components
-              and an appropriate mounting arrangement.
-            </p>
-
-            <h3>Repeated loading</h3>
-            <p>
-              Evaluate the laboratory’s drop tower as a potential
-              apparatus for repeated controlled low-energy loading.
-              Its suitability and delivered loading must be
-              characterized through supervised pilot work.
-            </p>
-
-            <h3>Deformation measurement</h3>
-            <p>
-              Explore force-time recording, high-speed imaging, and
-              digital image correlation to assess loading and surface
-              deformation.
-            </p>
-
-            <p>
-              These are proposed methods. Final materials, geometry,
-              loading parameters, and measurement procedures remain
-              under development.
-            </p>
-          </article>
-        </section>
-
-        <section
-          class="section"
-          id="progress"
-          aria-labelledby="progress-heading"
-        >
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Selected milestones</p>
-              <h2 id="progress-heading">Project development</h2>
-            </div>
-          </div>
-
-          <div class="development-grid">
-            <article class="development-card">
-              <span class="step-number">October 2026</span>
-              <h3>Proposal development</h3>
-              <p>
-                Developed the modular gingival-jaw feasibility proposal,
-                with direction reviewed by Dr. Alshareef.
-              </p>
-            </article>
-
-            <article class="development-card">
-              <span class="step-number">November 2026</span>
-              <h3>Literature investigation</h3>
-              <p>
-                Began investigating reusable jaw models, tissue
-                properties, synthetic materials, and experimental
-                methods. Source verification remains ongoing.
-              </p>
-            </article>
-
-            <article class="development-card">
-              <span class="step-number">December 2026</span>
-              <h3>CAD preparation</h3>
-              <p>
-                Established Autodesk Fusion as an immediate training
-                priority while continuing to refine the independent
-                project’s scientific and experimental basis.
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section class="section about-section">
+        <dl class="definition-list">
           <div>
-            <p class="eyebrow">My contribution</p>
-            <h2>Learning to develop an experiment.</h2>
+            <dt>Partial-jaw segment</dt>
+
+            <dd>
+              Provides the selected anatomical context and
+              structural support. The region and necessary
+              level of detail remain to be selected.
+            </dd>
           </div>
 
-          <div class="about-copy">
-            <p>
-              My work to date has centered on proposal development,
-              organizing the literature investigation, and technical
-              preparation. I am especially interested in developing
-              CAD skills and improving physical prototypes through
-              testing.
-            </p>
-
-            <p>
-              A separate introductory CAD assignment from Peace Aina
-              supports my technical training. It is distinct from
-              the independent jaw-model project.
-            </p>
-          </div>
-        </section>
-
-        <section class="section about-section">
           <div>
-            <p class="eyebrow">Current boundaries</p>
-            <h2>What remains to be established</h2>
+            <dt>Tooth component</dt>
+
+            <dd>
+              Provides a defined geometry and contact location
+              through which loading can be applied.
+            </dd>
           </div>
 
-          <div class="about-copy">
-            <p>
-              Prototype performance and experimental results are not
-              yet established. The tissue representation, comparison
-              variable, materials, and testing procedure require
-              further investigation and mentor discussion.
-            </p>
+          <div>
+            <dt>Compliant gingival component</dt>
 
-            <p>
-              Repeated drop-tower loading is not currently established
-              as a simulation of chewing or grinding. Any future
-              findings will describe the synthetic model under its
-              documented test conditions.
-            </p>
-          </div>
-        </section>
-
-        <section class="section" aria-labelledby="resource-heading">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">Selected resource</p>
-              <h2 id="resource-heading">Existing anatomical geometry</h2>
-            </div>
+            <dd>
+              Represents the external gum component proposed in
+              the initial study. Its geometry, attachment,
+              and material require justification.
+            </dd>
           </div>
 
-          <p class="section-intro">
-            Open-Full-Jaw is an existing dataset being considered
-            as a source of anatomical geometry. Its models are the
-            work of the original authors; selection and adaptation
-            for this physical experiment remain under investigation.
+          <div>
+            <dt>Interfaces and mounting</dt>
+
+            <dd>
+              Locate and retain the components while allowing
+              loading and observation. Their influence on
+              unwanted movement and repeatability must be
+              assessed.
+            </dd>
+          </div>
+        </dl>
+
+        <p>
+          Gingiva and the periodontal ligament have distinct
+          anatomical roles. Determining whether the ligament
+          or separate bone regions need representation is part
+          of the model-definition work.
+        </p>
+
+        <p>
+          Existing anatomical geometry is intended to provide
+          a starting point where practical. The development task
+          is to evaluate and adapt it for the physical experiment,
+          with attribution to the original creators.
+        </p>
+      </section>
+
+      <section
+        class="article-section"
+        id="approach"
+      >
+        <p class="eyebrow">04 / Proposed approach</p>
+
+        <h2>
+          Linking fabrication, loading, and measurement.
+        </h2>
+
+        <h3>Design and fabrication</h3>
+
+        <p>
+          Autodesk Fusion is the current CAD training priority.
+          The intended design work includes adapting source
+          geometry, exploring replaceable components, and
+          developing interfaces and mounting features. Printing
+          or casting choices will depend on the component’s
+          intended behavior and fabrication requirements.
+        </p>
+
+        <h3>Repeated controlled loading</h3>
+
+        <p>
+          The initial proposal identifies the laboratory’s drop
+          tower as a potential apparatus for repeated low-energy
+          loading. Pilot work would need to establish suitable
+          contact, support, and loading conditions and
+          characterize the force delivered to the specimen.
+        </p>
+
+        <p>
+          The setup has not been established as a simulation of
+          chewing or grinding. Any such connection would require
+          evidence that the selected loading reproduces the
+          relevant features of the biological event.
+        </p>
+
+        <h3>Observation and measurement</h3>
+
+        <p>
+          The proposed measurement approach includes force-time
+          recording, high-speed imaging, and digital image
+          correlation for surface displacement and strain.
+          Camera access, tracking quality, and matching image
+          and force records would need to be evaluated.
+        </p>
+
+        <h3>Feasibility before interpretation</h3>
+
+        <p>
+          A useful first platform should support consistent
+          assembly, measurable response, and a clear account
+          of variation. Repeated loading of one specimen and
+          comparison across independently fabricated specimens
+          answer different questions; both need to be considered
+          in the eventual experimental plan.
+        </p>
+
+        <div class="callout">
+          <h3>Scope of interpretation</h3>
+
+          <p>
+            Future findings would describe the synthetic model
+            under its documented conditions. They would not,
+            by themselves, establish clinical outcomes or
+            reproduce biological disease.
           </p>
+        </div>
+      </section>
 
+      <section
+        class="article-section"
+        id="contribution"
+      >
+        <p class="eyebrow">05 / My contribution</p>
+
+        <h2>Work completed or started so far</h2>
+
+        <p>
+          This is my first research project. My work to date has
+          focused on developing the idea, finding relevant
+          resources, and beginning the technical learning needed
+          to implement it.
+        </p>
+
+        <ul class="detail-list">
+          <li>
+            <strong>Project development:</strong>
+            worked on the initial concept and proposal and
+            explored how a modular physical model could be
+            implemented.
+          </li>
+
+          <li>
+            <strong>Literature review:</strong>
+            begun reviewing relevant loading, tissue, and
+            material literature, with further reading and
+            source verification ongoing.
+          </li>
+
+          <li>
+            <strong>Materials investigation:</strong>
+            identified potential materials for the planned
+            model. Their suitability for the final experiment
+            remains to be evaluated.
+          </li>
+
+          <li>
+            <strong>Anatomical model sourcing:</strong>
+            identified the Open-Full-Jaw collection of 17
+            patient-specific datasets as a source for planned
+            geometry work.
+          </li>
+
+          <li>
+            <strong>Research communication:</strong>
+            organized a Google Slides presentation to bring
+            the project direction, sources, and implementation
+            questions together.
+          </li>
+
+          <li>
+            <strong>CAD learning:</strong>
+            started foundational Autodesk Fusion tutorials.
+          </li>
+        </ul>
+
+        <p>
+          These activities establish a starting point. A completed
+          jaw assembly, validated testing method, and experimental
+          findings are not yet established.
+        </p>
+      </section>
+
+      <section
+        class="article-section"
+        id="mentorship"
+      >
+        <p class="eyebrow">06 / Research setting</p>
+
+        <h2>Mentorship and technical development</h2>
+
+        <p>
+          The project is developing at the University of South
+          Carolina under faculty mentor Dr. Ahmed A. Alshareef,
+          with direct graduate research mentorship from
+          Peace Aina.
+        </p>
+
+        <p>
+          I am learning to turn a broad interest into a manageable
+          experiment: formulate a question, understand the
+          structures involved, identify a feasible approach,
+          and use evidence to guide the next decision.
+        </p>
+
+        <p>
+          Related CAD training and collaborative assignments
+          contribute to my technical development. Their
+          contributions remain distinct from the independent
+          jaw-model project.
+        </p>
+      </section>
+
+      <section
+        class="article-section"
+        id="resources"
+      >
+        <p class="eyebrow">07 / Selected resource</p>
+
+        <h2>Open-Full-Jaw</h2>
+
+        <p>
+          Gholamalizadeh and colleagues’
+          <em>
+            Open-Full-Jaw: An open-access dataset and pipeline
+            for finite element models of human jaw
+          </em>
+          provides the collection identified for geometry
+          investigation. This is a resource created by the
+          original authors, rather than a model I developed.
+        </p>
+
+        <p>
+          Its relevance to the physical project depends on
+          inspecting the supplied anatomy and file formats,
+          then determining what adaptation is needed for
+          fabrication and modular assembly.
+        </p>
+
+        <div class="actions">
           <a
             class="text-link"
             href="https://github.com/diku-dk/Open-Full-Jaw"
           >
-            Explore the Open-Full-Jaw repository ↗
+            Original repository ↗
           </a>
-        </section>
-      </main>
 
-      <footer class="site-footer">
-        <span>Isaac Lenard · Research & Design</span>
-        <a href={base}>Return to homepage ←</a>
-      </footer>
+          <a
+            class="text-link"
+            href="https://doi.org/10.1016/j.cmpb.2022.107009"
+          >
+            Original publication ↗
+          </a>
+        </div>
+      </section>
     </div>
-  </body>
-</html>
+  </div>
+</SiteLayout>

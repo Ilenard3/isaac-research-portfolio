@@ -1,232 +1,293 @@
 ---
-import "../styles/global.css";
+import SiteLayout from "../layouts/SiteLayout.astro";
 
 const base = import.meta.env.BASE_URL;
 ---
 
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta
-      name="description"
-      content="Isaac Lenard's portfolio exploring dental biomechanics, anatomical modeling, CAD, and physical prototype development."
-    />
-    <meta name="theme-color" content="#193c34" />
-    <title>Isaac Lenard | Research & Design</title>
-  </head>
+<SiteLayout
+  title="Research & Design"
+  description="Isaac Lenard is a Biological Sciences undergraduate exploring dental biomechanics, anatomical modeling, and physical model development."
+>
+  <section
+    class="home-intro"
+    aria-labelledby="home-title"
+  >
+    <div>
+      <p class="eyebrow">
+        Research & design / University of South Carolina
+      </p>
 
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+      <h1 id="home-title">
+        Exploring dental biomechanics through model development.
+      </h1>
 
-    <div class="page">
-      <header class="site-header">
-        <a class="name" href={base}>
-          Isaac Lenard<span>.</span>
+      <p class="lead">
+        I’m Isaac Lenard, a Biological Sciences undergraduate
+        in the South Carolina Honors College pursuing a
+        pre-dental path.
+      </p>
+
+      <p>
+        My current research interests sit at the intersection
+        of oral anatomy, mechanical behavior, and physical
+        prototyping. I’m learning to connect what a biological
+        structure does with how an experimental model should
+        be designed and tested.
+      </p>
+
+      <div class="actions">
+        <a
+          class="button"
+          href={`${base}research/gingival-jaw/`}
+        >
+          Explore the current project →
         </a>
 
-        <nav aria-label="Main navigation">
-          <a href="#research">Research</a>
-          <a href="#development">Development</a>
-          <a href="#about">About</a>
-        </nav>
-      </header>
-
-      <main id="main">
-        <section
-          class="hero"
-          id="home"
-          aria-labelledby="hero-heading"
+        <a
+          class="text-link"
+          href={`${base}about/`}
         >
-          <p class="eyebrow">University of South Carolina</p>
-
-          <h1 id="hero-heading">
-            Understanding anatomy.<br />
-            Exploring mechanics.<br />
-            <span>Developing models.</span>
-          </h1>
-
-          <p class="intro">
-            I’m Isaac, an undergraduate exploring dental biomechanics
-            through anatomical modeling, CAD, and physical prototype
-            development.
-          </p>
-
-          <div class="hero-links">
-            <a class="button" href="#research">
-              Explore my research ↓
-            </a>
-
-            <a class="text-link" href="#about">
-              About me ↗
-            </a>
-          </div>
-        </section>
-
-        <section
-          class="section"
-          id="research"
-          aria-labelledby="research-heading"
-        >
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">01 / Research</p>
-              <h2 id="research-heading">Current project</h2>
-            </div>
-
-            <span class="section-note">
-              Experimental dental biomechanics
-            </span>
-          </div>
-
-          <article class="project-card">
-            <div class="project-topline">
-              <span class="status">Early-stage development</span>
-              <span class="project-id">GJ-01</span>
-            </div>
-
-            <h3>Modular Dental Biomechanics Model</h3>
-
-            <p class="project-summary">
-              Developing a modular synthetic tooth-bearing partial-jaw
-              model for controlled mechanical experimentation.
-            </p>
-
-            <p>
-              The broader aim is to understand whether the model can be
-              fabricated, assembled, repeatedly loaded, and measured
-              consistently enough to support meaningful comparisons.
-            </p>
-
-            <dl class="project-details">
-              <div>
-                <dt>Current focus</dt>
-                <dd>
-                  Anatomy, literature review, and CAD preparation
-                </dd>
-              </div>
-
-              <div>
-                <dt>Faculty mentor</dt>
-                <dd>Dr. Ahmed A. Alshareef</dd>
-              </div>
-
-              <div>
-                <dt>Graduate research mentor</dt>
-                <dd>Peace Aina</dd>
-              </div>
-            </dl>
-
-            <div class="tags" aria-label="Project topics">
-              <span>Anatomical modeling</span>
-              <span>Autodesk Fusion</span>
-              <span>Modular design</span>
-              <span>Repeated loading</span>
-            </div>
-
-            <div class="hero-links">
-              <a
-                class="button"
-                href={`${base}research/gingival-jaw/`}
-              >
-                Read the project overview →
-              </a>
-            </div>
-          </article>
-        </section>
-
-        <section
-          class="section"
-          id="development"
-          aria-labelledby="development-heading"
-        >
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow">02 / Development</p>
-
-              <h2 id="development-heading">
-                From understanding to testing
-              </h2>
-            </div>
-          </div>
-
-          <p class="section-intro">
-            A development framework for connecting anatomical
-            understanding with design decisions and experimental
-            evidence.
-          </p>
-
-          <div class="development-grid">
-            <article class="development-card">
-              <span class="step-number">01</span>
-
-              <h3>Understand</h3>
-
-              <p>
-                Investigate tooth-supporting tissues, loading, and
-                existing models to define what the physical model
-                should represent.
-              </p>
-            </article>
-
-            <article class="development-card">
-              <span class="step-number">02</span>
-
-              <h3>Design & build</h3>
-
-              <p>
-                Develop CAD skills and explore replaceable components,
-                assembly interfaces, materials, and mounting
-                arrangements.
-              </p>
-            </article>
-
-            <article class="development-card">
-              <span class="step-number">03</span>
-
-              <h3>Test & refine</h3>
-
-              <p>
-                Establish suitable loading and measurement methods,
-                then use observations to guide revisions.
-              </p>
-            </article>
-          </div>
-        </section>
-
-        <section
-          class="section about-section"
-          id="about"
-          aria-labelledby="about-heading"
-        >
-          <div>
-            <p class="eyebrow">03 / About</p>
-            <h2 id="about-heading">Learning through making.</h2>
-          </div>
-
-          <div class="about-copy">
-            <p>
-              I’m a Biological Sciences undergraduate in the
-              South Carolina Honors College at the University of
-              South Carolina, pursuing a pre-dental path with an
-              interest in dental biomechanics and experimental
-              model development.
-            </p>
-
-            <p>
-              I’m especially interested in building physical prototypes,
-              understanding how their components work together, and
-              using testing to inform better designs.
-            </p>
-          </div>
-        </section>
-      </main>
-
-      <footer class="site-footer">
-        <span>Isaac Lenard</span>
-        <span>Research & Design</span>
-        <a href="#home">Back to top ↑</a>
-      </footer>
+          About me & my interests
+        </a>
+      </div>
     </div>
-  </body>
-</html>
+
+    <aside
+      class="brief-panel"
+      aria-label="Research at a glance"
+    >
+      <p class="eyebrow">At a glance</p>
+
+      <dl class="fact-list">
+        <div>
+          <dt>Field</dt>
+          <dd>
+            Experimental craniofacial & dental biomechanics
+          </dd>
+        </div>
+
+        <div>
+          <dt>Project focus</dt>
+          <dd>
+            A modular synthetic tooth-bearing partial-jaw model
+          </dd>
+        </div>
+
+        <div>
+          <dt>Current phase</dt>
+          <dd>
+            Literature review, CAD learning, and design preparation
+          </dd>
+        </div>
+
+        <div>
+          <dt>Longer-term aim</dt>
+          <dd>
+            A physical platform for controlled, repeatable
+            mechanical experiments
+          </dd>
+        </div>
+      </dl>
+    </aside>
+  </section>
+
+  <section
+    class="section"
+    aria-labelledby="featured-title"
+  >
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">01 / Featured research</p>
+
+        <h2 id="featured-title">
+          Modular Dental Biomechanics Model
+        </h2>
+      </div>
+
+      <span class="status">
+        Early-stage development
+      </span>
+    </div>
+
+    <article class="feature-card">
+      <div>
+        <p class="card-label">
+          GJ-01 / Independent undergraduate project
+        </p>
+
+        <h3>
+          A model that can be assembled, revised, and evaluated.
+        </h3>
+
+        <p>
+          The project began with a proposal to develop a
+          synthetic partial-jaw model containing a tooth
+          component and replaceable compliant gingiva. Its
+          original comparison considers reference and reduced
+          gingival thickness under repeated controlled loading.
+        </p>
+
+        <p>
+          The immediate challenge is establishing a defensible
+          model: identifying the relevant anatomy, selecting
+          materials, and determining how fabrication, assembly,
+          and measurement affect consistency.
+        </p>
+
+        <a
+          class="text-link"
+          href={`${base}research/gingival-jaw/`}
+        >
+          Read the rationale, approach, and current status →
+        </a>
+      </div>
+
+      <div class="feature-aside">
+        <h4>What I’m working toward</h4>
+
+        <ul class="plain-list">
+          <li>
+            Understand which anatomical features the experiment
+            needs to represent.
+          </li>
+
+          <li>
+            Develop replaceable components and a practical assembly.
+          </li>
+
+          <li>
+            Evaluate a suitable repeated-loading and
+            measurement approach.
+          </li>
+
+          <li>
+            Use evidence from testing to guide design improvements.
+          </li>
+        </ul>
+
+        <p class="small-note">
+          These are development objectives. A tested platform
+          and experimental findings are not yet established.
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section
+    class="section"
+    aria-labelledby="contribution-title"
+  >
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">02 / Work so far</p>
+
+        <h2 id="contribution-title">
+          Building the foundation
+        </h2>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <article class="info-card">
+        <p class="card-label">Scientific preparation</p>
+
+        <h3>Defining the problem</h3>
+
+        <p>
+          I have worked on the project concept and begun
+          reviewing literature on dental loading, tissue
+          properties, and synthetic model development.
+          Anatomical understanding and source verification
+          remain active priorities.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <p class="card-label">Models & materials</p>
+
+        <h3>Finding a starting point</h3>
+
+        <p>
+          I have identified potential fabrication materials
+          and the Open-Full-Jaw collection of 17 patient-specific
+          datasets as a source of geometry for the planned work.
+          Geometry adaptation and material suitability still
+          require evaluation.
+        </p>
+      </article>
+
+      <article class="info-card">
+        <p class="card-label">Technical preparation</p>
+
+        <h3>Learning to implement it</h3>
+
+        <p>
+          I have started Autodesk Fusion tutorials and organized
+          a Google Slides presentation to bring the project’s
+          ideas, sources, and implementation questions together.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section
+    class="section split-section"
+    aria-labelledby="perspective-title"
+  >
+    <div>
+      <p class="eyebrow">03 / Perspective</p>
+
+      <h2 id="perspective-title">
+        What interests me about this work
+      </h2>
+    </div>
+
+    <div class="prose">
+      <p>
+        I’m most interested in building and improving the modular
+        model. To do that meaningfully, I want to understand the
+        anatomy first: what each structure does, how the
+        components interact, and why a particular simplification
+        belongs in the experiment.
+      </p>
+
+      <p>
+        That connection between understanding and making is what
+        draws me toward technical design. I want to develop the
+        judgment to explain a design decision, evaluate what
+        happened, and make the next version better.
+      </p>
+
+      <a
+        class="text-link"
+        href={`${base}about/#research-statement`}
+      >
+        Read my research perspective →
+      </a>
+    </div>
+  </section>
+
+  <section class="section closing-section">
+    <p class="eyebrow">Explore further</p>
+
+    <h2>
+      The project, the reasoning, and the person behind it.
+    </h2>
+
+    <div class="actions">
+      <a
+        class="button"
+        href={`${base}research/`}
+      >
+        Research overview →
+      </a>
+
+      <a
+        class="text-link"
+        href={`${base}about/`}
+      >
+        Background & interests →
+      </a>
+    </div>
+  </section>
+</SiteLayout>
